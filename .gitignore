@@ -1,0 +1,14 @@
+# Terraform runtime
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Variable definitions with real values
+terraform.tfvars
+
+# Backup / editor noise
+*.bak
+*.swp
+.DS_Store
